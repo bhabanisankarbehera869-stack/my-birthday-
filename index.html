@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Happy Birthday Barsha ❤️</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', sans-serif;
+    background: linear-gradient(135deg, #ffb6d9, #d9b3ff, #b3e5ff);
+    color: white;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+/* Floating balloons */
+
+.balloon {
+    position: fixed;
+    bottom: -120px;
+    width: 40px;
+    height: 55px;
+    border-radius: 50%;
+    animation: float 10s linear infinite;
+    z-index: 0;
+    opacity: 0.85;
+}
+
+.balloon::after {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 50px;
+    background: white;
+    top: 55px;
+    left: 50%;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0) rotate(0deg);
+    }
+    100% {
+        transform: translateY(-120vh) rotate(20deg);
+    }
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    padding: 45px 15px;
+}
+
+h1 {
+    font-size: clamp(35px, 8vw, 65px);
+    color: #ff2f92;
+    text-shadow: 2px 3px 5px white;
+}
+
+.subtitle {
+    color: #7b1767;
+    font-size: 20px;
+    margin-top: 15px;
+}
+
+.panda {
+    font-size: 120px;
+    margin: 30px 0 10px;
+    animation: panda 2s infinite ease-in-out;
+}
+
+@keyframes panda {
+    0%, 100% { transform: rotate(-5deg); }
+    50% { transform: rotate(5deg); }
+}
+
+.card {
+    background: rgba(255,255,255,0.88);
+    color: #d63384;
+    max-width: 400px;
+    margin: 25px auto;
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow: 0 10px 30px #b94f9c66;
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
+
+.scroll-text {
+    margin-top: 45px;
+    color: #7b1767;
+    font-size: 18px;
+    animation: bounce 1.5s infinite;
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(10px); }
+}
+
+.letter-btn {
+    background: #ff3399;
+    color: white;
+    border: none;
+    padding: 16px 25px;
+    border-radius: 30px;
+    font-size: 18px;
+    cursor: pointer;
+    margin-top: 25px;
+    box-shadow: 0 5px 15px #ff339955;
+}
+
+.letter-btn:hover {
+    background: #e60073;
+    transform: scale(1.05);
+}
+
+.letter {
+    display: none;
+    background: #fffafc;
+    color: #8a235e;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: left;
+    line-height: 1.8;
+    box-shadow: 0 10px 30px #a8328055;
+}
+
+.letter h2 {
+    text-align: center;
+    color: #ff3399;
+    margin-bottom: 20px;
+}
+
+.letter p {
+    margin-bottom: 18px;
+    font-size: 17px;
+}
+
+.footer {
+    color: #7b1767;
+    margin-top: 40px;
+    padding-bottom: 30px;
+}
+</style>
+</head>
+
+<body>
+
+<script>
+const colors = [
+    "#ff4d6d", "#ffd166", "#06d6a0",
+    "#4cc9f0", "#c77dff", "#ff85a1"
+];
+
+for (let i = 0; i < 35; i++) {
+    let balloon = document.createElement("div");
+
+    balloon.className = "balloon";
+    balloon.style.left = Math.random() * 100 + "%";
+
+    balloon.style.background = colors[
+        Math.floor(Math.random() * colors.length)
+    ];
+
+    balloon.style.animationDuration =
+        (6 + Math.random() * 10) + "s";
+
+    balloon.style.animationDelay =
+        (Math.random() * 10) + "s";
+
+    document.body.appendChild(balloon);
+}
+</script>
+
+<div class="container">
+
+    <h1>🎂 HAPPY BIRTHDAY 🎂</h1>
+
+    <p class="subtitle">
+        To My Beautiful Girl 💖
+    </p>
+
+    <div class="panda">🐼</div>
+
+    <div class="card">
+        <h2>Happy Birthday</h2>
+        <h2>Barsha Priyadarshini Barik 💗</h2>
+        <p>13 December 🎈</p>
+        <p>You are my sweetest happiness!</p>
+    </div>
+
+    <div class="scroll-text">
+        ↓ Scroll Down for Your Surprise ↓
+    </div>
+
+    <div style="height: 150px;"></div>
+
+    <h2 style="color:#8a235e;">
+        A Special Letter For You 💌
+    </h2>
+
+    <button class="letter-btn" onclick="openLetter()">
+        Open Your Birthday Letter 💝
+    </button>
+
+    <div class="letter" id="letter">
+
+        <h2>Happy Birthday Mama 🥳🎂</h2>
+
+        <p>
+            Tu mo life ra sabuthu special person.
+            Mu chahuchi tu sabubele aemiti khusi re raha,
+            tara sabu dreams pura hau au ta muha re
+            aei cute smile sabubele thau 🥰😘
+        </p>
+
+        <p>
+            Jete jhagada hau na kahiki,
+            tu mo pain sabubele special rahibu.
+            Thank you mo life re asiba pain.
+        </p>
+
+        <p>
+            Happy Birthday mama ☺️.
+            I love you so much 🫶😘.
+        </p>
+
+        <h2>Always Yours, Bhabani ❤️</h2>
+
+    </div>
+
+    <div class="footer">
+        Made with ❤️ by Bhabani
+    </div>
+
+</div>
+
+<script>
+function openLetter() {
+    let letter = document.getElementById("letter");
+
+    letter.style.display = "block";
+
+    letter.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+}
+</script>
+
+</body>
+</html>
